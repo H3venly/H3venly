@@ -3,6 +3,8 @@
 
 ![](https://komarev.com/ghpvc/?username=h3venly4&label=🎲&=h3venly&color=blueviolet)
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6C4E83FB&background=C273DA00&width=435&separator=%3C&lines=My+lies+never+bored+you%2C+right%3F%28%EF%BD%A5o%EF%BD%A5;%29)](https://git.io/typing-svg)
+
 <img width="675" height="900" alt="04750a43-1051-421d-9c84-18fdc5ece654_removalai_preview" src="https://github.com/user-attachments/assets/925e6e34-d7f7-4338-b4db-989a34248bb3" />
 
 
