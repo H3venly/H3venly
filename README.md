@@ -11,12 +11,12 @@
 
 
 <details>
-<summary>(´ε｀ )</summary> 
+<summary> pt info (´ε｀ )</summary> 
 
 <table>
   <tr>
     <td width="50%">
-      <h3>Pt Info</h3>
+      <h3></h3>
       <ul>
          <li>C+H heavily!!</li>
         <li>I'm usually off-tab, so w2i</li>
