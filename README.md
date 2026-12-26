@@ -23,8 +23,8 @@
       </ul>
     </td>
     <td width="50%">
-      <h3>ᕙ(  • ‿ •  )ᕗ</h3>
-        <p><img width="300" height="300" alt="Untitled1_20261226154817" src="https://github.com/user-attachments/assets/84c82231-c58e-4ed5-8266-d01552615a19" />
+      <h3></h3>
+        <p><img width="200" height="200" alt="Untitled1_20261226154817" src="https://github.com/user-attachments/assets/84c82231-c58e-4ed5-8266-d01552615a19" />
 </p>
     </td>
   </tr>
