@@ -9,6 +9,12 @@
 
 
 
+<details>
+<summary>About me</summary>
+
+I go by Heavenly; you can call me "Ven" for short. -wip
+
+</details>
 
 
 
