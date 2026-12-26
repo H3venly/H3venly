@@ -7,7 +7,8 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6C4E83FB&background=C273DA00&width=435&separator=%3C&lines=My+lies+never+bored+you%2C+right%3F%28%EF%BD%A5o%EF%BD%A5;%29)](https://git.io/typing-svg)
 
-<img width="513" height="278" alt="image" src="https://github.com/user-attachments/assets/06f2cb34-599b-4827-8e3b-e83573dc85e4" />
+
+
 
 <details>
 <summary>(´ε｀ )</summary> 
@@ -41,7 +42,7 @@
 
 
 
-
+<img width="513" height="278" alt="image" src="https://github.com/user-attachments/assets/06f2cb34-599b-4827-8e3b-e83573dc85e4" />
 
 
 
