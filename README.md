@@ -7,6 +7,9 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6C4E83FB&background=C273DA00&width=435&separator=%3C&lines=My+lies+never+bored+you%2C+right%3F%28%EF%BD%A5o%EF%BD%A5;%29)](https://git.io/typing-svg)
 
+<img width="300" height="300" alt="Untitled1_20261226161325" src="https://github.com/user-attachments/assets/e6583589-2f76-49b5-bc9d-921b39843f6e" />
+
+
 
 
 
