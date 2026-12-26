@@ -8,7 +8,7 @@
 <details>
 <summary>Info</summary> 
 
-<img width="675" height="900" alt="04750a43-1051-421d-9c84-18fdc5ece654_removalai_preview" src="https://github.com/user-attachments/assets/925e6e34-d7f7-4338-b4db-989a34248bb3" />
+<img width="540" height="720" alt="04750a43-1051-421d-9c84-18fdc5ece654_removalai_preview" src="https://github.com/user-attachments/assets/925e6e34-d7f7-4338-b4db-989a34248bb3" />
 
 
 </details> 
