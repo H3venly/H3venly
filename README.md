@@ -43,7 +43,8 @@
 
 
 
-<img width="1200" height="584" alt="Untitled1_20261226161530" src="https://github.com/user-attachments/assets/12bee6c7-0198-4d95-9a7b-5c898257ec08" />
+<img width="1200" height="180" alt="Untitled1_20261226162806" src="https://github.com/user-attachments/assets/6d4dcffe-5ce4-4c1e-bb06-f0bdc3333232" />
+
 
 
 
