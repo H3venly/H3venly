@@ -7,7 +7,22 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6C4E83FB&background=C273DA00&width=435&separator=%3C&lines=My+lies+never+bored+you%2C+right%3F%28%EF%BD%A5o%EF%BD%A5;%29)](https://git.io/typing-svg)
 
+<table>
+  <tr>
+   <td align="center" width="250">
 
+### 
+<img width="225" height="164" alt="Untitled1_20261226203108" src="https://github.com/user-attachments/assets/54225796-f283-4a3c-b2a1-83e77cb2fc6e" />
+
+
+  </td>
+ <td align="center" width="250">
+
+### 
+If I'm not at the Danganronpa area,I'm usually with my closest friend, [Rei](https://github.com/telamanic)
+  </td>
+  </tr>
+</table>
 
 <details>
 <summary>About me</summary>
@@ -50,26 +65,6 @@ Heavenly or Ven ㅤㅤ-ㅤㅤㅤshe/her/any ㅤㅤ-ㅤㅤ15yo ㅤㅤㅤㅤㅤㅤ
 <img width="300" height="300" alt="Untitled1_20261226161325" src="https://github.com/user-attachments/assets/e6583589-2f76-49b5-bc9d-921b39843f6e" />
 
 
-
-
-
-
-<table>
-  <tr>
-   <td align="center" width="250">
-
-### 
-<img width="225" height="164" alt="Untitled1_20261226203108" src="https://github.com/user-attachments/assets/54225796-f283-4a3c-b2a1-83e77cb2fc6e" />
-
-
-  </td>
- <td align="center" width="250">
-
-### 
-If I'm not at the Danganronpa area,I'm usually with my closest friend, [Rei](https://github.com/telamanic)
-  </td>
-  </tr>
-</table>
 
 
 
