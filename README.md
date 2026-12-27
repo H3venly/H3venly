@@ -12,7 +12,7 @@
 <details>
 <summary>About me</summary>
 
-I go by Heavenly; you can call me "Ven" for short. -wip
+Heavenly or Ven ㅤㅤ-ㅤㅤㅤshe/her/any ㅤㅤ-ㅤㅤ15yo ㅤㅤㅤㅤㅤㅤ-ㅤㅤㅤCanadian/Filipino
 
 </details>
 
