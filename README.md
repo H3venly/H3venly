@@ -56,17 +56,17 @@ Heavenly or Ven ㅤㅤ-ㅤㅤㅤshe/her/any ㅤㅤ-ㅤㅤ15yo ㅤㅤㅤㅤㅤㅤ
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+   <td align="center" width="250">
 
 ### 
 <img width="225" height="164" alt="Untitled1_20261226203108" src="https://github.com/user-attachments/assets/54225796-f283-4a3c-b2a1-83e77cb2fc6e" />
 
 
   </td>
-  <td width="50%" valign="top">
+ <td align="center" width="250">
 
 ### 
-If I'm not at the Danganronpa area,  ㅤㅤㅤㅤ ㅤㅤㅤㅤ ㅤㅤㅤㅤ ㅤI'm usually with my closest friend, [Rei](https://github.com/telamanic)
+If I'm not at the Danganronpa area,I'm usually with my closest friend, [Rei](https://github.com/telamanic)
   </td>
   </tr>
 </table>
