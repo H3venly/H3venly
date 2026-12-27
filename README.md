@@ -28,7 +28,7 @@ If I'm not at the Danganronpa area,I'm usually with my closest friend, [Rei](htt
 <details>
 <summary>About me</summary>
 
-Heavenly or Ven ㅤㅤ-ㅤㅤㅤshe/her/any ㅤㅤ-ㅤㅤ15yo ㅤㅤㅤㅤㅤㅤ-ㅤㅤㅤCanadian/Filipino
+Heavenly or Ven ㅤㅤ-ㅤㅤㅤshe/her/any ㅤㅤ-ㅤㅤ15yo ㅤㅤㅤ-ㅤㅤㅤCanadian/Filipino
 
 </details>
 
