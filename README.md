@@ -20,7 +20,7 @@
  <td align="center" width="250">
 
 ### 
-If I'm not at the Danganronpa area, I'm usually with my closest friend, [Rei](https://github.com/telamanic)
+If I'm not at the Danganronpa area, I'm usually with my closest friend, [Rei](https://github.com/telamanic) !!!
   </td>
   </tr>
 </table>
